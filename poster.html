@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Picture — Saturday 28 November 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    background: #f6f1e7;
+    color: #16161a;
+    font-family: Georgia, 'Times New Roman', serif;
+    padding: 18px 30px 14px 30px;
+  }
+  .sheet { width: 964px; height: 992px; display: flex; flex-direction: column; }
+
+  /* ---------- masthead ---------- */
+  .masthead {
+    background: #16161a;
+    color: #f6f1e7;
+    padding: 12px 22px 10px 22px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 5px solid #b91c1c;
+  }
+  .masthead .brand { font-size: 34px; letter-spacing: 2px; font-weight: bold; }
+  .masthead .brand em { color: #e8b4b4; font-style: normal; }
+  .masthead .dateline { text-align: right; font-family: Arial, Helvetica, sans-serif; }
+  .masthead .dateline .day { font-size: 17px; letter-spacing: 3px; font-weight: bold; }
+  .masthead .dateline .tag { font-size: 11px; letter-spacing: 2px; color: #c9c2b2; margin-top: 4px; }
+
+  /* ---------- lead story ---------- */
+  .lead {
+    margin-top: 14px;
+    border-top: 3px solid #16161a;
+    border-bottom: 3px solid #16161a;
+    padding: 12px 4px 10px 4px;
+    display: flex;
+    gap: 26px;
+  }
+  .lead .copy { flex: 1 1 600px; }
+  .kicker {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px; letter-spacing: 4px; font-weight: bold;
+    color: #b91c1c; text-transform: uppercase;
+  }
+  .lead h1 {
+    font-size: 40px; line-height: 1.04; margin-top: 7px;
+    letter-spacing: -0.5px;
+  }
+  .lead p {
+    font-size: 16.5px; line-height: 1.42; margin-top: 9px;
+    font-family: Arial, Helvetica, sans-serif; color: #2b2b30;
+  }
+  .lead p b { color: #16161a; }
+  .lead .figures {
+    flex: 0 0 250px;
+    display: flex; flex-direction: column; justify-content: center;
+    border-left: 2px solid #d8d0bd; padding-left: 24px;
+  }
+  .figure { margin: 6px 0; }
+  .figure .num { font-size: 52px; font-weight: bold; color: #b91c1c; line-height: 1; font-family: Arial, Helvetica, sans-serif; }
+  .figure .lbl { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-family: Arial, Helvetica, sans-serif; margin-top: 3px; }
+  .src { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #6d675a; margin-top: 10px; letter-spacing: 1px; }
+
+  /* ---------- two-up row ---------- */
+  .duo { margin-top: 14px; display: flex; gap: 24px; }
+  .duo article { flex: 1 1 0; border-top: 2px solid #16161a; padding-top: 12px; }
+  .duo h2 { font-size: 26px; line-height: 1.12; margin-top: 6px; }
+  .duo p { font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.5; margin-top: 8px; color: #2b2b30; }
+  .bignum {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 56px; font-weight: bold; color: #1d4ed8; line-height: 1; margin-top: 7px;
+  }
+  .bignum small { font-size: 22px; color: #1d4ed8; }
+  .duo .src { margin-top: 8px; }
+
+  /* ---------- three-up row ---------- */
+  .trio { margin-top: 16px; display: flex; gap: 22px; }
+  .trio article { flex: 1 1 0; border-top: 2px solid #16161a; padding-top: 12px; }
+  .trio h2 { font-size: 20px; line-height: 1.15; margin-top: 6px; }
+  .trio p { font-family: Arial, Helvetica, sans-serif; font-size: 13.5px; line-height: 1.5; margin-top: 7px; color: #2b2b30; }
+  .trio .src { margin-top: 7px; }
+  .statline {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px; font-weight: bold; margin-top: 8px; color: #16161a;
+  }
+  .statline span { color: #b91c1c; }
+
+  /* ---------- footer ---------- */
+  .foot {
+    margin-top: auto;
+    border-top: 3px solid #16161a;
+    padding-top: 12px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .foot .sources { font-size: 11.5px; color: #6d675a; letter-spacing: 0.5px; }
+  .foot .motto { font-size: 13px; font-weight: bold; letter-spacing: 3px; }
+  .foot .motto span { color: #b91c1c; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <div class="brand">THE WORLD <em>IN ONE PICTURE</em></div>
+    <div class="dateline">
+      <div class="day">SATURDAY · 28 NOVEMBER 2026</div>
+      <div class="tag">ONE IMAGE · ONE DAY · MAKE.FUN NEWS-IMAGE</div>
+    </div>
+  </header>
+
+  <section class="lead">
+    <div class="copy">
+      <div class="kicker">Lead — Afghanistan</div>
+      <h1>Blast at a school kills 10 in Afghanistan</h1>
+      <p>An explosion at a primary and middle school in <b>Asadabad, Kunar</b>, killed <b>10 people — most of them children</b> — and wounded <b>110</b> on Saturday morning. Officials say the blast came from a neighbouring depot storing explosives for mining companies, and blame negligence at the site.</p>
+      <p>The blast struck at 10 a.m. in the Andar Ser area; children were rushed to Asadabad Provincial Hospital.</p>
+      <div class="src">SOURCES: AP · REUTERS · CNN</div>
+    </div>
+    <div class="figures">
+      <div class="figure"><div class="num">10</div><div class="lbl">killed</div></div>
+      <div class="figure"><div class="num">110</div><div class="lbl">wounded</div></div>
+    </div>
+  </section>
+
+  <section class="duo">
+    <article>
+      <div class="kicker">War in Ukraine</div>
+      <div class="bignum">1,246</div>
+      <h2>Russia claims a record night of drones downed</h2>
+      <p>Moscow says its air defences shot down <b>1,246 Ukrainian drones</b> overnight — a near-record. More than 460 were aimed at the Moscow region; 123 were downed near the capital. The figure cannot be independently verified. Ukraine said it downed 141 of 162 Russian drones.</p>
+      <div class="src">SOURCE: REUTERS</div>
+    </article>
+    <article>
+      <div class="kicker">Middle East</div>
+      <div class="bignum">3<small>rd in 72h</small></div>
+      <h2>Saudi Arabia intercepts Houthi missile aimed at Riyadh</h2>
+      <p>Saudi air defences shot down a <b>Houthi cruise missile aimed at Riyadh</b> overnight — the third weapon type fired at the kingdom in 72 hours, after ballistic missiles on 26 November and drones on 27 November. The Houthis claimed strikes on Riyadh airport and energy sites; the coalition also intercepted a ballistic missile over Al-Shuqaiq.</p>
+      <div class="src">SOURCE: REUTERS</div>
+    </article>
+  </section>
+
+  <section class="trio">
+    <article>
+      <div class="kicker">Gaza</div>
+      <h2>Israeli strike kills 2 MSF staff in Gaza City</h2>
+      <p>An Israeli drone strike killed two Médecins Sans Frontières watchmen at a clinic in Gaza City on Friday night. MSF says <b>17 of its staff</b> have now been killed in Gaza since October 2023.</p>
+      <div class="statline">MSF staff killed: <span>17</span></div>
+      <div class="src">SOURCES: MSF · REUTERS</div>
+    </article>
+    <article>
+      <div class="kicker">Taiwan</div>
+      <h2>Taiwan votes as China circles the island</h2>
+      <p>Taiwan held local elections in all 22 cities and counties: the KMT won <b>11</b> top posts, the DPP <b>10</b>. Voters also backed a referendum to bring back nuclear power, with about <b>62% voting yes</b>. 33 Chinese warplanes circled the island before the vote.</p>
+      <div class="statline">KMT <span>11</span> · DPP <span>10</span></div>
+      <div class="src">SOURCES: REUTERS · TAIWAN CEC</div>
+    </article>
+    <article>
+      <div class="kicker">Germany</div>
+      <h2>Berlin passes a €556bn budget</h2>
+      <p>The Bundestag approved a record <b>€556 billion</b> budget for 2027 on Friday — defence spending jumps to <b>€110bn</b>, with €210bn in new borrowing, the second-highest since the Second World War.</p>
+      <div class="statline">Defence: <span>€110bn</span></div>
+      <div class="src">SOURCE: REUTERS · APPROVED FRI 27 NOV</div>
+    </article>
+  </section>
+
+  <footer class="foot">
+    <div class="sources">Sources: AP · Reuters · CNN · MSF · Taiwan Central Election Commission · 28 November 2026</div>
+    <div class="motto">ONE IMAGE <span>·</span> ONE DAY</div>
+  </footer>
+
+</div>
+</body>
+</html>

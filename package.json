@@ -1,0 +1,1 @@
+{"description":"Saturday 28 November 2026's world news summed up in one 1024x1024 picture.","license":"MIT","name":"news-image-20261128","scripts":{"build":"node render.mjs","start":"node render.mjs"},"type":"module","version":"1.0.0"}
